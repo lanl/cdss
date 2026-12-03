@@ -41,6 +41,14 @@ Kamalavasan Kamalakkannan is a computer scientist in CAI-1, Applied Computer Sci
 
 </div>
 
+#### Kevin Sherida 
+<div style="display:inline-block; margin-bottom: 50px;">
+<img src="/cdss/assets/img/kevin.png" style="margin-right:15px; width: 30%; float: left;"/>
+
+HPC Architect at Los Alamos National Laboratory in HPC-ENV where he conducts performance analysis of weapons codes and develops trace-based emulation tools to help optimize for future systems. Recent work includes scalable vector/graph search for the DIANA project and validation/benchmarking of agentic methods on the Artimis project. Previously, he worked at the National Security Agency for ten years as an Applied Mathematician developing algorithms on a wide variety of HPC systems.
+
+</div>
+
 #### Sumathi Lakshmiranganatha 
 
 <div style="display:inline-block; margin-bottom: 50px;">
