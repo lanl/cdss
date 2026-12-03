@@ -39,6 +39,7 @@ Jered is a staff scientist in CAI-1 with a background in high-performance comput
 
 Kamalavasan Kamalakkannan is a computer scientist in CAI-1, Applied Computer Science. His background includes accelerator architecture design and reconfigurable computing. His research interests span hardware–software co-design, memory-access accelerators, architectural simulation, and agentic workflows for high-performance software and accelerator design.
 
+</div>
 
 #### Sumathi Lakshmiranganatha 
 
