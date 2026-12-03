@@ -37,6 +37,8 @@ Jered is a staff scientist in CAI-1 with a background in high-performance comput
 <div style="display:inline-block; margin-bottom: 50px;">
 <img src="/cdss/assets/img/Vasan.png" style="margin-right:15px; width: 30%; float: left;"/>
 
+CAI-1 Applied Computer Science
+
 Kamalavasan Kamalakkannan is a computer scientist in CAI-1, Applied Computer Science. His background includes accelerator architecture design and reconfigurable computing. His research interests span hardware–software co-design, memory-access accelerators, architectural simulation, and agentic workflows for high-performance software and accelerator design.
 
 </div>
@@ -44,6 +46,8 @@ Kamalavasan Kamalakkannan is a computer scientist in CAI-1, Applied Computer Sci
 #### Kevin Sherida 
 <div style="display:inline-block; margin-bottom: 50px;">
 <img src="/cdss/assets/img/kevin.png" style="margin-right:15px; width: 30%; float: left;"/>
+
+HPC-ENV High Performacne Computing Environments 
 
 HPC Architect at Los Alamos National Laboratory in HPC-ENV where he conducts performance analysis of weapons codes and develops trace-based emulation tools to help optimize for future systems. Recent work includes scalable vector/graph search for the DIANA project and validation/benchmarking of agentic methods on the Artimis project. Previously, he worked at the National Security Agency for ten years as an Applied Mathematician developing algorithms on a wide variety of HPC systems.
 
@@ -61,10 +65,15 @@ Sumathi is a computational scientist with a background in Electrical and Compute
 
 #### Thomas Vogel
 
+<div style="display:inline-block; margin-bottom: 50px;">
+<img src="/cdss/assets/img/Vogel.png" style="margin-right:15px; width: 30%; float: left;"/>
 
 
+CAI-1 Applied Computer Science
 
+Thomas Vogel is a computational physicist and expert in algorithmic development of Monte Carlo and molecular dynamics sampling methods. His work spans multiple disciplines like structure formation in biophysics and microstructure evolution in solids. He used machine-learning methods to classify conformations and detect thermodynamic transitions in polymer systems. Thomas spent multiple years of his career in academia, teaching and mentoring students at all levels, including undergraduates.
 
+</div>
 
 
 
