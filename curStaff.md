@@ -22,7 +22,7 @@ Galen Shipman is a computer scientist at Los Alamos National Laboratory where he
 #### Blanche Stora
 
 <div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/stora.png" style="margin-right:15px; width: 30%; float: left;"/>
+<img src="/cdss/assets/img/stora.jpg" style="margin-right:15px; width: 30%; float: left;"/>
 
 
 CAI-1 Applied Computer Science Blanche is a graduate student intern in CAI-1. Her work at LANL focuses on benchmarking and optimizing LLM workflows for a variety of CPU architectures. She is currently working on a PhD in computer science on the topic of LLM agents and tools. 
@@ -73,7 +73,7 @@ Sumathi is a computational scientist with a background in Electrical and Compute
 #### Thomas Vogel
 
 <div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/Vogel.png" style="margin-right:15px; width: 30%; float: left;"/>
+<img src="/cdss/assets/img/Vogel.jpg" style="margin-right:15px; width: 30%; float: left;"/>
 
 
 CAI-1 Applied Computer Science
