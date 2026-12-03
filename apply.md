@@ -8,7 +8,7 @@ layout: page
 To apply to the summer school, you must:
 
 - Be enrolled in a graduate program at an accredited university in a relevant field of study
-- Able to work onsite in Ann Arbor Michigan for 10 weeks, sometime from mid-May through mid-August of 2027 (exact dates TBD)
+- Able to work onsite in **Ann Arbor Michigan** for 10 weeks, sometime from mid-May through mid-August of 2027 (exact dates TBD)
 - **The School is open to non-U.S. citizens**
 
 ## Desired Qualifications for 2027 CDSS
