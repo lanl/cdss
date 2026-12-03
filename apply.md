@@ -8,16 +8,16 @@ layout: page
 To apply to the summer school, you must:
 
 - Be enrolled in a graduate program at an accredited university in a relevant field of study
-- Able to work onsite in Los Alamos for 10 weeks, sometime from mid-May through mid-August of 2026 (exact dates TBD)
-- **The School is open to non-U.S. citizens!**
+- Able to work onsite in Ann Arbor Michigan for 10 weeks, sometime from mid-May through mid-August of 2026 (exact dates TBD)
+- **The School is open to non-U.S. citizens**
 
-## Desired Qualifications for 2026 CDSS
+## Desired Qualifications for 2027 CDSS
 
-- **Computer Scientists:** Specializations in HPC with expertise in MPI, benchmarking, GPU programming, optimization, and performance analysis
+- **Computer Scientists:** Specializations in HPC with expertise in hardware design, hardware modeling, performance analysis, and optimization. 
 - **Applied Mathematicians:** Focus on numerical methods, including experience with time integration schemes for PDEs, hybrid methods
-- **Physicists:** Strong background in multimaterial hydrodynamics, detonation, combustion, and reactive flow models with an interest in applying these areas to computational simulations
+- **Physicists:** Strong background in multimaterial hydrodynamics, radiation transport, adaptive mesh refinement methods, with an interest in applying these areas to computational simulations
 
-Students will be chosen based both on their qualifications and on the alignment of their skills and interests with the focus area of the summer school.  Broadly speaking, we will attempt to create a balanced team with an even distribution of students from the desired disciplines.
+Students will be chosen based both on their qualifications and on the alignment of their skills and interests with the focus area of the summer school.  
 
 ## Compensation
 
@@ -25,6 +25,6 @@ Los Alamos National Laboratory offers very competitive compensation:
 
 * 10 week salary of $9-12K (based on education and experience)
 
-## [Application Form](https://forms.gle/kQHPpE3JHnvkexQk7)
+## [Application Form](https://forms.gle/7htjn4ZHKdzBR6ox7)
 
  Please use the form and include your C.V. and a cover letter describing your research interests.

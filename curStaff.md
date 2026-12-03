@@ -5,81 +5,58 @@ layout: page
 
 # Summer School Leads
 
-#### Andrés Yagüe López 
+#### Galen Shipman 
 
 <div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/andres_yague_lopez.png" style="margin-right:15px; width: 30%; float: left;"/>
+<img src="/cdss/assets/img/gshipman-headshot.png" style="margin-right:15px; width: 30%; float: left;"/>
 
 CAI-1 Applied Computer Science
 
-Andrés is a staff scientist in CAI-1 with a background in numerical methods, solar physics and nuclear astrophysics. He has worked in magnetohydrodinamics, nucleosynthesis and galactic chemical evolution simulations, including stiff nuclear networks, developing novel numerical methods for the latter. He is interested in developing simulations that can take full advantage of HPC systems capabilities.
+Galen Shipman is a computer scientist at Los Alamos National Laboratory where he focusses on hardware/software codesign for large scale simulation and increasingly, ML workloads. He currently serves as Chief Architect for Advanced Technology systems and leads the Systematic Improvement by Design team at LANL. When he isn't on the computer you can find him alpine skiing.
+
 
 </div>
 
-# 2026 Summer School Mentors
+# 2027 Summer School Mentors
 
-#### Andrew Reisner
+#### Blanche Stora
+
+#### Jered Dominguez-Trujillo
 
 <div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/reisner_ment.jpg" style="margin-right:15px; width: 30%; float: left;"/>
+<img src="/cdss/assets/img/jdt.jpg" style="margin-right:15px; width: 30%; float: left;"/>
 
 CAI-1 Applied Computer Science
 
-Andrew is a computer scientist with a background in high performance
-computing and numerical analysis.  He has experience in improving the
-performance and scalability of structured multilevel solvers.  His
-interests include parallel numerical algorithms on emerging
-architectures and scalable linear solvers.
-<br>
+Jered is a staff scientist in CAI-1 with a background in high-performance computing, hardware-software co-design, and numerical methods for hydrodynamics. He has experience optimizing hydrodynamics and transport algorithms, computational kernels, and communication patterns; modeling the performance of parallel multiphysics applications; and prototyping near-memory accelerators. His research interests include emerging architectures, hardware-software co-design, and performance modeling.
 
-Andrew is an alumnus of the 2014 summer school class.
 
 </div>
 
-#### Brendan Krueger
-
+#### Kamalavasan (Vasan) Kamalakkannan 
 <div style="display:inline-block; margin-bottom: 50px;">
-<!--<img src="/cdss/assets/img/reisner_ment.jpg" style="margin-right:15px; width: 30%; float: left;"/>-->
+<img src="/cdss/assets/img/Vasan.png" style="margin-right:15px; width: 30%; float: left;"/>
 
-CAI-1 Applied Computer Science
-
-Brendan is a computational scientist with experience in high performance computing and physical simulations.  He has worked on many projects at LANL, including the Eulerian Applications Project, the Singe thermonuclear reactions library, the Portage remapping library, and the FleCSI framework.  His experience includes implementing physics models, porting code to run on GPUs, and developing software infrastructure to support subject-matter experts in writing their own simulation tools.
-
-</div>
-
-#### Philipp Edelmann
-
-<div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/philipp.jpeg" style="margin-right:15px; width: 30%; float: left;"/>
-
-CAI-1 Applied Computer Science
-
-Philipp is a staff scientist in CAI-1 with a background in stellar
-astrophysics, numerical methods for hydrodynamics, and high-performance
-computing. He has experience with implicit solvers for low Mach number
-hydrodynamics, nuclear reaction networks, and spectral methods.
-Currently he is working on developing portable and scalable multiphysics
-applications as part of the Ristra project.
-
-</div>
-
-#### Richard Berger
-
-<!-- <div style="display:inline-block">
-<img src="/cdss/assets/img/nirmal.jpeg" style="margin-right:15px; width: 50%; float: left;"/> -->
-CAI-1 Applied Computer Science
-<!-- </div> -->
+Kamalavasan Kamalakkannan is a computer scientist in CAI-1, Applied Computer Science. His background includes accelerator architecture design and reconfigurable computing. His research interests span hardware–software co-design, memory-access accelerators, architectural simulation, and agentic workflows for high-performance software and accelerator design.
 
 
-#### Sumathi Lakshmiranganatha
+#### Sumathi Lakshmiranganatha 
 
 <div style="display:inline-block; margin-bottom: 50px;">
 <img src="/cdss/assets/img/Sumathi.png" style="margin-right:15px; width: 30%; float: left;"/>
 
 CAI-1 Applied Computer Science
 
-Sumathi is a computational scientist with a background in Electrical and Computer Engineering. She has experience in porting and optimization of scientific applications like weather and power grid models on heterogeneous computing architectures. Her research interests include parallel-in-time algorithms on emerging hardware architectures and explainable machine learning models for scientific applications.
+Sumathi is a computational scientist with a background in Electrical and Computer Engineering. She has experience porting and optimizing scientific applications for heterogeneous computing architectures. Her research interests include parallel-in-time algorithms on emerging hardware architectures, explainable machine learning for scientific applications, and the use of machine learning, large language models, and agentic AI for code optimization and hardware–software co-design. She is also interested in benchmarking LLM performance across GPU accelerators to better understand their behavior and capabilities. Sumathi was an intern at CDSS in 2018.
 </div>
+
+#### Thomas Vogel
+
+
+
+
+
+
 
 
 <h1> Founder </h1>
@@ -91,6 +68,7 @@ Al McPherson is a computer scientist and the former lead of the CAI-1 Co-Design 
 </div>
 
 <h1> Previous Leads </h1> 
+- Andrés Yagüe López 
 - Julien Loiseau 
 - Hyun Lim
 - Christoph Junghans
@@ -99,7 +77,9 @@ Al McPherson is a computer scientist and the former lead of the CAI-1 Co-Design 
 
 <h1> Previous mentors </h1>
 - Andrew Gaspar
+- Andrew Reisner
 - Ben Bergen
+- Brendan Krueger
 - Chris Malone
 - Chris Mauney
 - David Gunter
@@ -118,7 +98,9 @@ Al McPherson is a computer scientist and the former lead of the CAI-1 Co-Design 
 - Nirmal Prajapati
 - Patricia (Pat) Grubel
 - Patrick McCormick
+- Philipp Edelmann
 - Reid Priedhorsky
+- Richard Berger
 - Sam Jones
 - Thomas Vogel
 - Wesley Paul Even
