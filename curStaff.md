@@ -50,7 +50,7 @@ Kamalavasan Kamalakkannan is a computer scientist in CAI-1, Applied Computer Sci
 
 </div>
 
-#### Kevin Sherida 
+#### Kevin Sheridan
 <div style="display:inline-block; margin-bottom: 50px;">
 <img src="/cdss/assets/img/kevin.png" style="margin-right:15px; width: 30%; float: left;"/>
 
