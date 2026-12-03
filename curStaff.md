@@ -24,7 +24,7 @@ Galen Shipman is a computer scientist at Los Alamos National Laboratory where he
 #### Jered Dominguez-Trujillo
 
 <div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/jdt.jpg" style="margin-right:15px; width: 30%; float: left;"/>
+<img src="/cdss/assets/img/jdt.png" style="margin-right:15px; width: 30%; float: left;"/>
 
 CAI-1 Applied Computer Science
 
