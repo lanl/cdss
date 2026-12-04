@@ -5,4 +5,7 @@ layout: page
 
 ## Summer School Leads
 
-TBD
+### Galen Shipman
+
+CAI-1  
+[cdss@lanl.gov](mailto:cdss@lanl.gov)
