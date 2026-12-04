@@ -6,11 +6,13 @@ layout: page
 # Summer School Leads
 
 #### Galen Shipman 
-
+<div style="margin-bottom: 1rem;">
+  CAI-1<br>
+  Applied Computer Science
+</div>
 <div style="display:inline-block; margin-bottom: 50px;">
 <img src="/cdss/assets/img/gshipman-headshot.png" style="margin-right:15px; width: 30%; float: left;"/>
 
-CAI-1 Applied Computer Science
 
 Galen Shipman is a computer scientist at Los Alamos National Laboratory where he focusses on hardware/software codesign for large scale simulation and increasingly, ML workloads. He currently serves as Chief Architect for Advanced Technology systems and leads the Systematic Improvement by Design team at LANL. When he isn't on the computer you can find him alpine skiing.
 
