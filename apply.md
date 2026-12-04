@@ -13,9 +13,15 @@ To apply to the summer school, you must:
 
 ## Desired Qualifications for 2027 CDSS
 
-- **Computer Scientists:** Specializations in HPC with expertise in hardware design, hardware modeling, performance analysis, and optimization. 
-- **Applied Mathematicians:** Focus on numerical methods, including experience with time integration schemes for PDEs, hybrid methods
-- **Physicists:** Strong background in multimaterial hydrodynamics, radiation transport, adaptive mesh refinement methods, with an interest in applying these areas to computational simulations
+- **Computer Architecture and Electrical Engineering:** Processor microarchitecture, accelerators, memory systems, architecture simulation, and hardware modeling.
+
+- **Computer Science and HPC:** Parallel programming, compilers, performance engineering, GPU programming, and runtime systems.
+
+- **Artificial Intelligence:** Large language models, AI agents, automated reasoning, evolutionary search, and AI-assisted software engineering.
+
+- **Applied Mathematics and Computational Science:**  Numerical algorithms, scientific simulation, computational modeling, and algorithmic complexity.
+
+Students are not expected to have expertise in all areas. The school emphasizes interdisciplinary collaboration, allowing participants to contribute their individual expertise while developing an understanding of the broader co-design process.
 
 Students will be chosen based both on their qualifications and on the alignment of their skills and interests with the focus area of the summer school.  
 

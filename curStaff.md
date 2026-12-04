@@ -19,6 +19,18 @@ Galen is a computer scientist at Los Alamos National Laboratory where he focusse
 
 </div>
 
+#### Thomas Vogel
+<div style="margin-bottom: 1rem;">
+  CAI-1<br>
+  Applied Computer Science
+</div>
+<div style="display:inline-block; margin-bottom: 50px;">
+<img src="/cdss/assets/img/Vogel.jpg" style="margin-right:15px; width: 30%; float: left;"/>
+
+Thomas is a computational physicist and expert in algorithmic development of Monte Carlo and molecular dynamics sampling methods. His work spans multiple disciplines like structure formation in biophysics and microstructure evolution in solids. He used machine-learning methods to classify conformations and detect thermodynamic transitions in polymer systems. Thomas spent multiple years of his career in academia, teaching and mentoring students at all levels, including undergraduates.
+
+</div>
+
 # 2027 Summer School Mentors
 
 #### Blanche Stora
@@ -83,18 +95,7 @@ Kevin is an HPC Architect at Los Alamos National Laboratory in HPC-ENV where he 
 Sumathi is a computational scientist with a background in Electrical and Computer Engineering. She has experience porting and optimizing scientific applications for heterogeneous computing architectures. Her research interests include parallel-in-time algorithms on emerging hardware architectures, explainable machine learning for scientific applications, and the use of machine learning, large language models, and agentic AI for code optimization and hardware–software co-design. She is also interested in benchmarking LLM performance across GPU accelerators to better understand their behavior and capabilities. Sumathi was an intern at CDSS in 2018.
 </div>
 
-#### Thomas Vogel
-<div style="margin-bottom: 1rem;">
-  CAI-1<br>
-  Applied Computer Science
-</div>
-<div style="display:inline-block; margin-bottom: 50px;">
-<img src="/cdss/assets/img/Vogel.jpg" style="margin-right:15px; width: 30%; float: left;"/>
 
-
-Thomas is a computational physicist and expert in algorithmic development of Monte Carlo and molecular dynamics sampling methods. His work spans multiple disciplines like structure formation in biophysics and microstructure evolution in solids. He used machine-learning methods to classify conformations and detect thermodynamic transitions in polymer systems. Thomas spent multiple years of his career in academia, teaching and mentoring students at all levels, including undergraduates.
-
-</div>
 
 
 

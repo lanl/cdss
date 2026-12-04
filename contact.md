@@ -6,6 +6,5 @@ layout: page
 ## Summer School Leads
 
 ### Galen Shipman
-
-CAI-1  
+### Thomas Vogel 
 [cdss@lanl.gov](mailto:cdss@lanl.gov)
