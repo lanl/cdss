@@ -107,13 +107,13 @@ R.I.P. (Retired in Paradise) <br>
 Al McPherson is a computer scientist and the former lead of the CAI-1 Co-Design team.
 </div>
 
-<h1> Previous Leads </h1> 
-- Andrés Yagüe López 
+<h1> Previous Leads </h1>
 - Julien Loiseau 
 - Hyun Lim
 - Christoph Junghans
 - Robert Pavel
 - Vinay Ramakrishnaiah
+- Ben Bergen
 
 <h1> Previous mentors </h1>
 - Andrew Gaspar
@@ -144,3 +144,8 @@ Al McPherson is a computer scientist and the former lead of the CAI-1 Co-Design 
 - Sam Jones
 - Thomas Vogel
 - Wesley Paul Even
+- Christoph Junghans
+- Patrick Diehl
+- Andrés Yagüe López
+- Oleg Korobkin
+- Ryan Wollaeger
